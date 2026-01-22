@@ -18,7 +18,7 @@ test('Home Page Test', async ({ }) => {
     await expect(newPage).toHaveTitle('STORE');
     await newPage.close();
     // Optionally, close browser after test
-    // await browser.close();
+    await browser.close();
 });
 
 
