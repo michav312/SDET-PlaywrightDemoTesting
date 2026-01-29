@@ -4,11 +4,6 @@ import { test, expect, chromium } from '@playwright/test';
 test('Login', async ({ }) => {
     //open browser in diffrent monitor
     const browser = await chromium.launch({
-        headless: false,
-        args: [
-            '--window-position=2050,0', // Change 1920 to your first monitor's width
-            '--window-size=0,0'    // Optional: set window size
-        ]
     });
     const context = await browser.newContext()
     const newPage = await context.newPage();

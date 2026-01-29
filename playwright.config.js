@@ -26,6 +26,13 @@ export default defineConfig({
   reporter: [['html'],['github']],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
+    headless: false,
+    launchOptions:{
+              args: [
+            '--window-position=2050,0', // Change 1920 to your first monitor's width
+            '--window-size=0,0'    // Optional: set window size
+        ]
+    },
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
 
